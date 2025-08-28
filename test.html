@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Instant-download Canva templates & SVG files for crafters. Personalize and print in minutes!">
+  <title>EJ Printables | Digital Designs for Crafters</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/20449fb6b0.js" crossorigin="anonymous"></script>
+  <style>
+    /* ===== ENHANCED CSS ===== */
+:root {
+  --primary: #ff69b4;
+  --primary-dark: #e0529c;
+  --secondary: #ff99cc;
+  --dark: #333;
+  --light: #fdfdfd;
+  --gray: #666;
+  --shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: var(--secondary);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.3s;
+}
+nav a:hover {
+  opacity: 0.8;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: linear-gradient(to right, #ffdde1, #ee9ca7);
+}
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-family: 'Fredoka One', cursive;
+}
+.hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 1.5rem;
+}
+.notice-small {
+  font-size: 0.9rem;
+  margin-top: 1.5rem;
+  opacity: 0.8;
+}
+
+/* Buttons */
+.cta {
+  margin-top: 1.5rem;
+}
+.btn-primary {
+  padding: 0.8rem 1.8rem;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+.btn-secondary {
+  padding: 0.8rem 1.8rem;
+  background: white;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.btn-secondary:hover {
+  background: #fff5f9;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    }
+.categories, .products {
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    .categories h3, .products h3 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+    .category-grid, .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .slider {
+      overflow-x: auto;
+      white-space: nowrap;
+      padding: 1rem;
+    }
+    .slider img {
+      width: 300px;
+      margin-right: 1rem;
+      border-radius: 10px;
+      display: inline-block;
+    }
+    .notice {
+      background: #ffe0e0;
+      padding: 1rem;
+      text-align: center;
+      font-weight: bold;
+    }
+.price {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+.old-price {
+  text-decoration: line-through;
+  color: var(--gray);
+  font-size: 0.9rem;
+  margin-left: 0.5rem;
+}
+
+/* Upsell */
+.upsell {
+  position: relative;
+  border: 2px solid gold;
+}
+.upsell-badge {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  background: gold;
+  color: var(--dark);
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+/* FAQ */
+.faq {
+  padding: 3rem 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.faq h3 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.faq-item {
+  margin-bottom: 1.5rem;
+}
+.faq-q {
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 0.5rem;
+}
+.faq-a {
+  color: var(--gray);
+  margin-left: 1rem;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+.newsletter {
+  background: rgba(255,255,255,0.1);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.newsletter input {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  width: 60%;
+  margin-right: 0.5rem;
+}
+footer a {
+  color: white;
+  margin: 0 0.8rem;
+  font-size: 1.2rem;
+}
+
+/* Back to Top */
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  padding: 12px 15px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  display: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+#backToTop:hover {
+  background: var(--primary-dark);
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 1rem;
+  }
+  nav {
+    margin-top: 1rem;
+  }
+  nav a {
+    margin: 0 0.8rem;
+  }
+  .hero h2 {
+    font-size: 2rem;
+  }
+  .category-grid, .product-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+  .newsletter input {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Logo Animation */
+.logo-container.float img {
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-container float">
+      <img src="images/logo.png" alt="EJ Printables - Digital Designs for Crafters" style="height: 50px;">
+    </div>
+    <nav>
+      <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="#shop"><i class="fa-solid fa-cart-shopping"></i> Shop</a>
+      <a href="#freebies"><i class="fa-solid fa-gift"></i> Freebies</a>
+      <a href="#testimonials"><i class="fa-solid fa-star"></i> Reviews</a>
+      <a href="#contact"><i class="fa-solid fa-address-book"></i> Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Instant-Download Designs for Crafters & Small Businesses</h2>
+    <p>Get pro-quality templates <strong>100% editable in Canva</strong>—no design skills needed!</p>
+    <div class="cta">
+      <button class="btn-primary">Shop Best Sellers</button>
+      <button class="btn-secondary">Get Your Free SVG Now!</button>
+    </div>
+    <p class="notice-small">⭐ 500+ happy customers | 24/7 downloads</p>
+  </section>
+
+  <!-- ===== SHOP SECTION (UPGRADED) ===== -->
+  <section id="shop" class="categories">
+    <h3>Browse Categories</h3>
+    <div class="category-grid">
+      <div class="card">
+        <img src="images/default.png" alt="Christmas" class="card-thumb">
+        <p>🎄 Christmas</p>
+      </div>
+      <div class="card">
+        <img src="images/default.png" alt="Mother" class="card-thumb">
+        <p>👩 Mother's Day</p>
+      </div>
+      <div class="card">
+        <img src="images/default.png" alt="Father" class="card-thumb">
+        <p>👨 Father's Day</p>
+      </div>
+      <div class="card">
+        <img src="images/default.png" alt="School" class="card-thumb">
+        <p>🎓 Back to School</p>
+      </div>
+      <div class="card">
+        <img src="images/default.png" alt="Christmas" class="card-thumb">
+        <p>🎂 Birthday Templates</p>
+      </div>
+      <div class="card">
+        <img src="images/default.png" alt="Christmas" class="card-thumb">
+        <p>❤️ Valentine's Day</p>
+      </div>
+    </div>
+    <h3 style="margin-top: 3rem;">Shop by Product Type</h3>
+    <div class="category-grid">
+      <div class="card">
+        <img src="images/default.png" alt="Stickers" class="card-thumb">
+        <p>Stickers</p>
+      </div>
+      <div class="card">
+        <img src="images/default.png" alt="Mug Designs" class="card-thumb">
+        <p>Mug Designs</p>
+      </div>
+      <div class="card">
+        <img src="images/default.png" alt="Tote Bag Prints" class="card-thumb">
+        <p>Tote Bag Prints</p>
+      </div>
+      <div class="card">
+        <img src="images/default.png" alt="Shirt Designs" class="card-thumb">
+        <p>Shirt Designs</p>
+      </div>
+      <div class="card">
+        <img src="images/default.png" alt="Gift Tags" class="card-thumb">
+        <p>Gift Tags</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS (WITH UPSELL) ===== -->
+  <section class="products">
+    <h3>Bestselling Digital Templates</h3>
+    <div class="product-grid">
+      <div class="card">
+        <img src="images/default.png" alt="Printing Business Starter Bundle - 50+ Canva Files">
+        <h4>Printing Business Starter Bundle</h4>
+        <p class="price">₱49 <span class="old-price">₱199</span> (75% OFF!)</p>
+        <button class="btn-outline">Preview</button>
+        <button class="btn-primary">Instant Download</button>
+      </div>
+      <!-- Upsell Card -->
+      <div class="card upsell">
+        <p class="upsell-badge">🔥 HOT DEAL</p>
+        <img src="images/default.png" alt="Holiday Ultimate Bundle - 100+ Files">
+        <h4>Ultimate Holiday Bundle</h4>
+        <p class="price">₱199 <span class="old-price">₱499</span></p>
+        <button class="btn-primary">Save 60% Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ (NEW) ===== -->
+  <section class="faq">
+    <h3>FAQ</h3>
+    <div class="faq-item">
+      <p class="faq-q">❔ How do I download my files?</p>
+      <p class="faq-a">Instantly after payment! You’ll get a ZIP file via email.</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">❔ Can I resize SVGs?</p>
+      <p class="faq-a">Yes! All files are 100% scalable without quality loss.</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER (UPGRADED) ===== -->
+  <footer>
+    <div class="newsletter">
+      <p>Get 10% OFF your first order!</p>
+      <input type="email" placeholder="Your email...">
+      <button class="btn-small">Subscribe</button>
+    </div>
+    <p>Follow us: 
+      <a href="https://facebook.com/ejprintables" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://instagram.com/ejprintables" target="_blank"><i class="fab fa-instagram"></i></a>
+    </p>
+    <p>&copy; 2025 EJ Printables. All rights reserved.</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop">↑</button>
+
+  <script>
+    // Back to Top Button
+    const backToTop = document.getElementById('backToTop');
+    window.onscroll = function () {
+      backToTop.style.display = window.scrollY > 300 ? 'block' : 'none';
+    };
+    backToTop.onclick = function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+</body>
+</html>
